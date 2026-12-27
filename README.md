@@ -22,5 +22,6 @@
 • ˖°. : Boundaries: No face reveals, No Voice/Video calls until i trust you, No means No, do not fight me on my own personal boundaries.
 
 • ·₊˚☄ : Note!: i am socially awkward and never know how to continue conversations and get self conscious easy and get scared easily by social situations. Be patient with me please! and please no drama! if you dont like me just block me instead of fighting me!        ───╯
+
 •                                                                                                                          
  ₊˚⊹☆ Take care of yourself! ☆⊹˚₊
