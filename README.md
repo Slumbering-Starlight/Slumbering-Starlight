@@ -1,16 +1,18 @@
-## Hi there 👋
+₊˚⊹☆ Helloo!!! welcome to my page!! ☆⊹˚₊
 
-<!--
-**Slumbering-Starlight/Slumbering-Starlight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+╭────
+• ミ★ : Pronouns: He/Him
 
-Here are some ideas to get you started:
+• ˚✦｡': Fandoms: Kingdom Hearts, My hero academia / anime in general, Sonic the hedgehog, Deltarune, Murder drones, Splatoon, Spooky month, Obey me!, Dandy's world / roblox in general.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• ⋆☾⁺₊ : Do Not Interact if: You're homophobic, transphobic, sexist, racist, hides hurtful words/offensive takes desguised as "dark humor" 
+
+• ˙✧˖° : Likes: Video games, Anime watching, Movies, Music, Drawing - art block at the moment...
+
+• ₊˚⊹ : Dms: Always open!
+
+• ✴︎˚｡⋆ : Friend requests: Ask first please!! and only friend me if you intend on actually being friends! 
+
+• ·₊˚☄ : Note!: i am socially awkward and never know how to continue conversations and get self conscious easy and get scared easily by social situations. Be patient with me please! and please no drama! if you dont like me just block me instead of fighting me!
+                                                                                                                          ───╯
+₊˚⊹☆ Take care of yourself! ☆⊹˚₊
