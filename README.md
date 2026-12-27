@@ -5,7 +5,7 @@
 ╭────
 • ミ★ : Pronouns: He/Him
 
-• ˚✦｡': Fandoms: Kingdom Hearts, My hero academia / anime in general, Sonic the hedgehog, Deltarune, Murder drones, Splatoon, Spooky month, Obey me!, Dandy's world / roblox in general.
+• ˚✦｡': Fandoms: Kingdom Hearts, My hero academia / anime in general, Sonic the hedgehog, Deltarune, Murder drones, Splatoon, Spooky month, Obey me!, Dandy's world / roblox in general. And probably more who knows!!!
 
 • ⋆☾⁺₊ : Do Not Interact if: You're homophobic, transphobic, sexist, racist, hides hurtful words/offensive takes desguised as "dark humor" 
 
