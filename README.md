@@ -1,7 +1,7 @@
 <img src="https://i.pinimg.com/1200x/0d/8f/14/0d8f1400ad21984e1a18e9aee7e5f356.jpg" width="500" />
 ★ Sign my Atabook! ★ https://l0stwithinspace.atabook.org/
 
--
+•
 ₊˚⊹☆ Helloo!!! welcome to my page!! ☆⊹˚₊
 
 ╭────
@@ -21,6 +21,6 @@
 
 • ˖°. : Boundaries: No face reveals, No Voice/Video calls until i trust you, No means No, do not fight me on my own personal boundaries.
 
-• ·₊˚☄ : Note!: i am socially awkward and never know how to continue conversations and get self conscious easy and get scared easily by social situations. Be patient with me please! and please no drama! if you dont like me just block me instead of fighting me!                                                                                                           ───╯
--                                                                                                                          
+• ·₊˚☄ : Note!: i am socially awkward and never know how to continue conversations and get self conscious easy and get scared easily by social situations. Be patient with me please! and please no drama! if you dont like me just block me instead of fighting me!        ───╯
+•                                                                                                                          
  ₊˚⊹☆ Take care of yourself! ☆⊹˚₊
